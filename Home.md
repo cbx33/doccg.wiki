@@ -1,10 +1,24 @@
 Card Types
 
-* Event
-* Mission
-* Productize
+* Achievement - If you manage to do what is on the card, you get bonus points/money
+  * Complete two projects in LA
+  * Complete a project with less than 2 people resources
+* Event - Played at any time unless the card states otherwise
+  * RAM Doubler - Doubles memory of machine - gives certain benefits/attribute changes
+  * Publicity - Run a publicity campaign - steal an opponents project card and their resources
+  * Defect - Headhunt an opponents resource - steal one opponents resource
+  * Scope Creep - Specs change - make a project more difficult for opponent
+  * Virus Attack - Affects a project somehow
+* Project - The missions the people have to complete, probably have a set of criteria, must have certain resource cards, and keep them there for a certain number of turns to complete the mission. The criteria would probably dictate resource types for the people personnel, like QA, dev, DB, project management....
+  * National Health Database
+  * Build Company Website
+  * Mobile App
+* Productize - When certain projects are complete, they can be productized, giving a certain number of points per turn as a bonus, could require a resource to be forever tied up as long as the product remains, hardware too. People need to choose between taking on many more missions or productizing
 * Resource
-  * People
+  * People - Would have attributes to assign to a project, as stated above
+    * Real People?? Need permission??
   * Hardware
+    * Servers
+    * Laptops
   * Software
-* Location
+* Location - Real world locations that could have positive or negative changes to the stats on the cards for a particular project.
