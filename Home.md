@@ -1,5 +1,7 @@
 Card Types
 
+Go through a bidding process for missions, sales rep card with stats like charisma, knowledge, pricing. Certain process defines who wins, sales rep needs to stay with team until complete. Possibly need other team members there to boost confidence in the sales meeting.
+
 * Achievement - If you manage to do what is on the card, you get bonus points/money
   * Complete two projects in LA
   * Complete a project with less than 2 people resources
@@ -9,6 +11,7 @@ Card Types
   * Defect - Headhunt an opponents resource - steal one opponents resource
   * Scope Creep - Specs change - make a project more difficult for opponent
   * Virus Attack - Affects a project somehow
+  * Packet Trace - Need someone with packet Trace skill
 * Project - The missions the people have to complete, probably have a set of criteria, must have certain resource cards, and keep them there for a certain number of turns to complete the mission. The criteria would probably dictate resource types for the people personnel, like QA, dev, DB, project management....
   * National Health Database
   * Build Company Website
