@@ -25,3 +25,8 @@ Go through a bidding process for missions, sales rep card with stats like charis
     * Laptops
   * Software
 * Location - Real world locations that could have positive or negative changes to the stats on the cards for a particular project.
+* Some cards need prerequisite software you have productized
+* Licence a product to enemy if they really need it
+* Leadership pins
+* QA roll for bugs, how many turns before becoming productive, need QA, more engineers more bugs killed per turn
+* Project plan phase
