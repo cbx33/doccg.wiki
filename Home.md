@@ -9,7 +9,8 @@ Go through a bidding process for missions, sales rep card with stats like charis
   * RAM Doubler - Doubles memory of machine - gives certain benefits/attribute changes
   * Publicity - Run a publicity campaign - steal an opponents project card and their resources
   * Defect - Headhunt an opponents resource - steal one opponents resource
-  * Scope Creep - Specs change - make a project more difficult for opponent
+  * Scope Creep - Specs change - make a project more difficult for opponent add additional dependency
+  * Scope reduce - Remove dependency on card
   * Virus Attack - Affects a project somehow
   * Packet Trace - Need someone with packet Trace skill
 * Project - The missions the people have to complete, probably have a set of criteria, must have certain resource cards, and keep them there for a certain number of turns to complete the mission. The criteria would probably dictate resource types for the people personnel, like QA, dev, DB, project management....
