@@ -30,3 +30,4 @@ Go through a bidding process for missions, sales rep card with stats like charis
 * Leadership pins
 * QA roll for bugs, how many turns before becoming productive, need QA, more engineers more bugs killed per turn
 * Project plan phase
+* Each card has a value a deck can't have more than X points
