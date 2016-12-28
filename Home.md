@@ -13,6 +13,7 @@ Go through a bidding process for missions, sales rep card with stats like charis
   * Scope reduce - Remove dependency on card
   * Virus Attack - Affects a project somehow
   * Packet Trace - Need someone with packet Trace skill
+  * Security Issue - Need security card
 * Project - The missions the people have to complete, probably have a set of criteria, must have certain resource cards, and keep them there for a certain number of turns to complete the mission. The criteria would probably dictate resource types for the people personnel, like QA, dev, DB, project management....
   * National Health Database
   * Build Company Website
@@ -32,3 +33,6 @@ Go through a bidding process for missions, sales rep card with stats like charis
 * QA roll for bugs, how many turns before becoming productive, need QA, more engineers more bugs killed per turn
 * Project plan phase
 * Each card has a value a deck can't have more than X points
+* Retrieve 3 from top or any 3 cards from discard pile
+* Maybe allow different number of cards per deck
+* If don't have resources at all can abandon a mission
