@@ -37,3 +37,4 @@ Go through a bidding process for missions, sales rep card with stats like charis
 * Retrieve 3 from top or any 3 cards from discard pile
 * Maybe allow different number of cards per deck
 * If don't have resources at all can abandon a mission
+* Rotate card stack through the different cycles, and peoples skills rotate too??
